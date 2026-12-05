@@ -7,6 +7,7 @@ import { RecordAndLive } from "@/components/sections/record-and-live";
 import { StatsStrip } from "@/components/sections/stats-strip";
 import { UseCases } from "@/components/sections/use-cases";
 import { SupportProject } from "@/components/sections/support-project";
+import { WindowsGuide } from "@/components/sections/windows-guide";
 
 export default function HomePage() {
   return (
@@ -17,6 +18,7 @@ export default function HomePage() {
       <FeatureShowcase />
       <RecordAndLive />
       <UseCases />
+      <WindowsGuide />
       <DownloadCta />
       <ContactBand />
       <SupportProject />

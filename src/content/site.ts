@@ -7,6 +7,7 @@ export const site = {
   keywords: [
     "AI video editor",
     "video editor for Windows",
+    "best video editing software for Windows 10",
     "Claude video editing",
     "Codex video editing",
     "Telugu video editor",
@@ -20,9 +21,9 @@ export const site = {
   /** When the content last changed (used in the sitemap); update when pages change. */
   updated: "2026-11-26",
   /** The home page title and description in search results. */
-  metaTitle: "Free AI Video Editor for Windows | OpenCineWorks",
+  metaTitle: "Best Free Video Editing Software for Windows 10 | OpenCineWorks",
   metaDescription:
-    "Download OpenCineWorks, a free video editor for Windows with Claude & Codex AI integration, auto captions, Telugu fonts, music, effects and more.",
+    "Looking for the best video editing software for Windows 10? Try OpenCineWorks free: Claude & Codex AI editing, auto captions, Telugu fonts and music.",
   /** Google Analytics 4 measurement ID (looks like G-XXXXXXXXXX). Leave empty to load no analytics. */
   analytics: { ga4Id: "" as string },
   tagline: "The AI video editor that Claude and Codex can edit with you.",

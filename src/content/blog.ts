@@ -245,10 +245,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "best-free-video-editing-software-for-windows",
-    title: "Best free video editing software for Windows: how to choose",
-    metaTitle: "Best Free Video Editing Software for Windows",
+    title: "Best video editing software for Windows 10: free options and how to choose",
+    metaTitle: "Best Video Editing Software for Windows 10 (Free)",
     description:
-      "An honest guide to choosing free video editing software for Windows: what to look for, and where Clipchamp, DaVinci Resolve, Shotcut, OpenShot and OpenCineWorks fit.",
+      "Looking for the best video editing software for Windows 10? An honest guide to free options: Clipchamp, DaVinci Resolve, Shotcut, OpenShot, Kdenlive and OpenCineWorks.",
     published: "2026-11-26",
     readMinutes: 6,
     screenshot: screenshots.editor,
@@ -263,6 +263,10 @@ export const blogPosts: BlogPost[] = [
           "Do you want AI help, or only a manual editor?",
           "Do you need your language (for example Telugu or Hindi) to render correctly?",
         ],
+      },
+      {
+        title: "Check that it suits your Windows 10 PC",
+        body: "Before you install any video editing software on Windows 10, check its system requirements: 64-bit support, memory, free disk space and whether it needs a recent graphics card.",
       },
       {
         title: "Microsoft Clipchamp",

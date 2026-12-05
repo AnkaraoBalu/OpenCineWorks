@@ -180,7 +180,7 @@ export const moreLandingPages: LandingPage[] = [
     slug: "video-editor-for-windows",
     label: "Video editor for Windows",
     summary: "Installs in a minute on Windows 10 and 11, with GPU-accelerated export.",
-    metaTitle: "Free Video Editor for Windows 10 & 11",
+    metaTitle: "Free Video Editing Software for Windows 10 & 11",
     metaDescription:
       "OpenCineWorks is a free video editor made for Windows 10 and 11: one-click installer, GPU-accelerated H.264 export, MP4, MOV, WebM and WAV support, no account.",
     eyebrow: "Made for Windows",
@@ -200,6 +200,10 @@ export const moreLandingPages: LandingPage[] = [
       },
     ],
     sections: [
+      {
+        title: "Looking for the best video editing software for Windows 10?",
+        body: "The best choice depends on your PC and the videos you make. OpenCineWorks is a free option to try on Windows 10: a timeline editor with captions, titles, music, screen recording and optional AI editing. Our guides section also compares it with other free editors.",
+      },
       {
         title: "Fast export on your graphics card",
         body: "When your PC has a graphics card that can encode H.264, OpenCineWorks uses it to render faster, and exports run in a background queue so you can keep working.",
@@ -223,6 +227,10 @@ export const moreLandingPages: LandingPage[] = [
       },
     ],
     faq: [
+      {
+        q: "What is the best video editing software for Windows 10?",
+        a: "There is no single best one for everyone. DaVinci Resolve suits advanced editing and colour on a strong PC, Clipchamp suits quick simple videos, and OpenCineWorks is a free option with captions, Indian-language titles and AI editing with Claude or Codex.",
+      },
       {
         q: "Which versions of Windows are supported?",
         a: "Windows 10 and Windows 11, 64-bit.",
