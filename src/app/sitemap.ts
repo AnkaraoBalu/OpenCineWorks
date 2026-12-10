@@ -14,6 +14,7 @@ const PAGES: { path: string; priority: number; changeFrequency: "weekly" | "mont
   { path: "/blog/", priority: 0.7, changeFrequency: "weekly" },
   { path: "/licenses/", priority: 0.3, changeFrequency: "yearly" },
   { path: "/privacy/", priority: 0.2, changeFrequency: "yearly" },
+  { path: "/privacy/mobile/", priority: 0.2, changeFrequency: "yearly" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
